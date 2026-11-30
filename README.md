@@ -299,6 +299,7 @@ Tools for building React Native apps with AI agents, and for putting AI inside y
 
 - [stripe-react-native](https://github.com/stripe/stripe-react-native) - Official Stripe SDK for payments in React Native.
 - [react-native-purchases](https://github.com/RevenueCat/react-native-purchases) - RevenueCat SDK for in-app purchases and subscriptions.
+- [adomatic-react-native](https://github.com/ad-o-matic/ad-o-matic-sdk/tree/main/packages/adomatic-react-native) - Zero-dependency P2P banner cross-promotion SDK with zero tracking, no GDPR popups, locked store links, and optional AdMob fallback.
 
 ## Development Tools
 
