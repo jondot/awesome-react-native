@@ -208,6 +208,7 @@ Tools for building React Native apps with AI agents, and for putting AI inside y
 - [Moti](https://github.com/nandorojo/moti) - Universal animation library powered by Reanimated, with a Framer Motion-like API.
 - [react-native-animatable](https://github.com/oblador/react-native-animatable) - Declarative transitions and standard animations.
 - [TypeGPU](https://github.com/software-mansion/TypeGPU) - Type-safe WebGPU toolkit for advanced GPU work.
+- [exodeui-react-native](https://github.com/exodeUI/exodeui) - React Native runtime for ExodeUI physics-driven animations, 220+ interactive mascots, and state-driven animated icons.
 
 ### Styling & Design Systems
 
