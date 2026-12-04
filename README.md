@@ -309,6 +309,7 @@ Tools for building React Native apps with AI agents, and for putting AI inside y
 - [react-native-rename](https://github.com/junedomingo/react-native-rename) - Rename a React Native app with one command.
 - [react-native-bundle-visualizer](https://github.com/callstack/react-native-bundle-visualizer) - See which packages inflate your bundle size.
 - [Re.Pack](https://github.com/callstack/repack) - Webpack/Rspack-based toolkit with code splitting and Module Federation for React Native.
+- [Vi Studio](https://github.com/victor-folorunso/vi-studio) - Beginner-friendly declarative language and IDE (desktop, browser and phone) that compiles to plain Expo/React Native, with a live preview and full access to RN packages.
 
 ### Debugging
 
