@@ -299,6 +299,7 @@ Tools for building React Native apps with AI agents, and for putting AI inside y
 
 - [stripe-react-native](https://github.com/stripe/stripe-react-native) - Official Stripe SDK for payments in React Native.
 - [react-native-purchases](https://github.com/RevenueCat/react-native-purchases) - RevenueCat SDK for in-app purchases and subscriptions.
+- [RevenueDot](https://github.com/revenuedot/react-native-purchases) - Open-source in-app purchase and subscription backend with RevenueCat-compatible React Native and Expo SDK (works in Expo Go via Test Store).
 
 ## Development Tools
 
