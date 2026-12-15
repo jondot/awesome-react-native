@@ -314,6 +314,7 @@ Tools for building React Native apps with AI agents, and for putting AI inside y
 
 - [Reactotron](https://github.com/infinitered/reactotron) - Desktop app for inspecting React Native apps: state, API requests, performance.
 - [Buoy](https://github.com/Buoy-gg/buoy) - Devtools that live in your app — and answer to your AI agent.
+- [Sidekito](https://sidekito.com) - Free macOS debugger for React Native: mock and throttle network requests, follow Redux and React Query, inspect elements, and let AI agents test iOS and Android over MCP.
 
 ### Testing
 
