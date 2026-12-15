@@ -240,6 +240,7 @@ Tools for building React Native apps with AI agents, and for putting AI inside y
 - [document-picker](https://github.com/react-native-documents/document-picker) - Document picker and viewer.
 - [expo-quick-actions](https://github.com/EvanBacon/expo-quick-actions) - Home screen quick actions and custom app icons.
 - [react-native-ssl-pinning](https://github.com/MaxToyberman/react-native-ssl-pinning) - SSL pinning and cookie handling.
+- [react-native-ble-bonded](https://github.com/devsilk-software/react-native-ble-bonded) - Bluetooth Low Energy connections that reconnect on their own and stay up in the background.
 
 ### Notifications
 
