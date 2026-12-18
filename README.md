@@ -115,6 +115,7 @@ Tools for building React Native apps with AI agents, and for putting AI inside y
 - [react-native-reanimated-carousel](https://github.com/dohooo/react-native-reanimated-carousel) - Swiper/carousel built entirely on Reanimated, the successor to snap-carousel.
 - [react-native-pager-view](https://github.com/callstack/react-native-pager-view) - Native ViewPager and UIPageViewController wrapper.
 - [react-native-copilot](https://github.com/mohebifar/react-native-copilot) - Step-by-step walkthrough tooltips for onboarding.
+- [react-native-smart-onboarding](https://github.com/NoobDigital/react-native-smart-onboarding) - Native iOS and Android onboarding with guided tutorials, spotlight highlights, centralised configuration, and persistent completion tracking.
 - [react-native-super-grid](https://github.com/saleel/react-native-super-grid) - Responsive grid view.
 - [react-native-circular-progress](https://github.com/bartgryszko/react-native-circular-progress) - Animated circular progress indicators.
 - [react-native-progress-steps](https://github.com/colbymillerdev/react-native-progress-steps) - Customizable progress stepper.
