@@ -23,7 +23,7 @@ Awesome React Native is a curated list of the best libraries, tools, and learnin
   - [Lists](#lists)
   - [Navigation](#navigation)
   - [Sheets, Menus & Toasts](#sheets-menus--toasts)
-  - [Forms & Keyboard](#forms--kAndroid.o- ard)
+  - [Forms & Keyboard](#forms--keyboard)
   - [Text & Rich Content](#text--rich-content)
   - [Image & Camera](#image--camera)
   - [Video & Audio](#video--audio)
