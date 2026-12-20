@@ -85,6 +85,7 @@ Tools for building React Native apps with AI agents, and for putting AI inside y
 - [react-native-executorch](https://github.com/software-mansion/react-native-executorch) - Declarative on-device AI inference powered by ExecuTorch, from Software Mansion.
 - [llama.rn](https://github.com/mybigday/llama.rn) - React Native binding of llama.cpp for running LLMs on device.
 - [react-native-fast-tflite](https://github.com/mrousavy/react-native-fast-tflite) - High-performance TensorFlow Lite inference with GPU acceleration.
+- [react-native-learnkit](https://github.com/benjaminharringtonrose/react-native-learnkit) - Run scikit-learn, XGBoost, LightGBM and CatBoost models on device over JSI, with the same outputs as Python.
 - [AI SDK](https://github.com/vercel/ai) - The AI toolkit for TypeScript; works in Expo and React Native apps for chat, streaming, and tool use.
 
 ### AI App Builders
