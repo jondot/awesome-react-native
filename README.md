@@ -349,8 +349,8 @@ Production apps you can learn from.
 - [Mattermost](https://github.com/mattermost/mattermost-mobile) - Mattermost's mobile apps.
 - [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat.ReactNative) - Rocket.Chat's mobile client.
 - [Artsy](https://github.com/artsy/eigen) - The art world in your pocket.
-- [YouTrack Mobile](https://github.com/JetBrains/youtrack-mobile) - JetBrains' YouTrack client for iOS and 
-[Outlayr](https://github.com/tryoutlayr/outlayr) - Local-first open-source expense tracker, budget app, and subscription tracker for iOS, Android, and web built with Expo.
+- [YouTrack Mobile](https://github.com/JetBrains/youtrack-mobile) - JetBrains' YouTrack client for iOS and Android.
+- [Outlayr](https://github.com/tryoutlayr/outlayr) - Local-first open-source expense tracker, budget app, and subscription tracker for iOS, Android, and web built with Expo.
 
 ## Learning
 
