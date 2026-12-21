@@ -205,6 +205,7 @@ Tools for building React Native apps with AI agents, and for putting AI inside y
 - [react-native-reanimated](https://github.com/software-mansion/react-native-reanimated) - The standard for performant animations, running on the UI thread.
 - [react-native-gesture-handler](https://github.com/software-mansion/react-native-gesture-handler) - Declarative, native-driven gesture system.
 - [react-native-skia](https://github.com/Shopify/react-native-skia) - High-performance 2D graphics with the Skia rendering engine.
+- [@mathnotes/mobile-ink](https://github.com/mathnotes-app/mobile-ink) - Native C++ Skia/Metal drawing engine and continuous multi-page notebook canvas for Apple Pencil and touch.
 - [Moti](https://github.com/nandorojo/moti) - Universal animation library powered by Reanimated, with a Framer Motion-like API.
 - [react-native-animatable](https://github.com/oblador/react-native-animatable) - Declarative transitions and standard animations.
 - [TypeGPU](https://github.com/software-mansion/TypeGPU) - Type-safe WebGPU toolkit for advanced GPU work.
