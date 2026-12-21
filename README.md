@@ -239,6 +239,7 @@ Tools for building React Native apps with AI agents, and for putting AI inside y
 - [react-native-background-downloader](https://github.com/kesha-antonov/react-native-background-downloader) - Download and upload large files, even when the app is backgrounded.
 - [document-picker](https://github.com/react-native-documents/document-picker) - Document picker and viewer.
 - [expo-quick-actions](https://github.com/EvanBacon/expo-quick-actions) - Home screen quick actions and custom app icons.
+- [expo-dynamic-app-icon](https://github.com/farisbasha/expo-dynamic-app-icon) - Switch the app icon at runtime on iOS and Android, with Liquid Glass, dark, tinted and adaptive icons.
 - [react-native-ssl-pinning](https://github.com/MaxToyberman/react-native-ssl-pinning) - SSL pinning and cookie handling.
 
 ### Notifications
