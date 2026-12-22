@@ -79,6 +79,7 @@ Tools for building React Native apps with AI agents, and for putting AI inside y
 - [mobile-mcp](https://github.com/mobile-next/mobile-mcp) - MCP server for mobile automation on iOS, Android, emulators, simulators, and real devices.
 - [ios-simulator-mcp](https://github.com/joshuayoes/ios-simulator-mcp) - MCP server for driving the iOS simulator: interact with UI, take screenshots, inspect the view hierarchy.
 - [Maestro](https://maestro.dev) - E2E testing framework with a built-in MCP server, letting agents run flows and control devices.
+- [VibeView](https://github.com/vibeview/skills) - MCP server and agent skill that run your React Native app on cloud iOS simulators, Android emulators and TVs, with hot reload from your local Metro.
 
 ### On-Device AI
 
