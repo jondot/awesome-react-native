@@ -314,6 +314,7 @@ Tools for building React Native apps with AI agents, and for putting AI inside y
 
 - [Reactotron](https://github.com/infinitered/reactotron) - Desktop app for inspecting React Native apps: state, API requests, performance.
 - [Buoy](https://github.com/Buoy-gg/buoy) - Devtools that live in your app — and answer to your AI agent.
+- [DroidXRay](https://github.com/XueHua-s/DroidXRay) - In-process Android debug workbench (113 KB browser UI + 14 MCP tools) for inspecting `AsyncStorage`/MMKV/SQLite and live-mocking React Native `fetch`/`axios` calls without rebuilding.
 
 ### Testing
 
