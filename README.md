@@ -219,6 +219,7 @@ Tools for building React Native apps with AI agents, and for putting AI inside y
 - [Stacks](https://github.com/grapp-dev/stacks) - Layout primitives for building consistent UIs.
 - [react-native-edge-to-edge](https://github.com/zoontek/react-native-edge-to-edge) - Effortless edge-to-edge display on Android.
 - [react-native-safe-area-context](https://github.com/AppAndFlow/react-native-safe-area-context) - Flexible safe area inset handling.
+- [Refy](https://github.com/viniciuscoimbra/refy-design) - Design system for React Native and web where one theme file restyles every component, with an MCP server so AI agents use the real components and validate their code.
 
 ### Internationalization
 
