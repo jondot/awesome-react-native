@@ -176,6 +176,7 @@ Tools for building React Native apps with AI agents, and for putting AI inside y
 - [react-native-image-crop-picker](https://github.com/ivpusic/react-native-image-crop-picker) - Image picker with camera, cropping, and compression.
 - [react-native-camera-kit](https://github.com/teslamotors/react-native-camera-kit) - High-performance camera library with barcode scanning, by Tesla.
 - [react-native-image-resizer](https://github.com/bamlab/react-native-image-resizer) - Resize local images natively.
+- [react-native-zoom-reanimated](https://github.com/kesha-antonov/react-native-zoom-reanimated) - Pinch, pan, and double-tap zoom for images and image galleries, built on Reanimated and Gesture Handler.
 
 ### Video & Audio
 
