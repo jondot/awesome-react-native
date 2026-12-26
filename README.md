@@ -122,6 +122,7 @@ Tools for building React Native apps with AI agents, and for putting AI inside y
 - [react-native-qrcode-svg](https://github.com/Expensify/react-native-qrcode-svg) - QR code generator based on react-native-svg.
 - [react-native-country-picker-modal](https://github.com/xcarpentier/react-native-country-picker-modal) - Country picker with flags, search, and localization.
 - [react-native-hole-view](https://github.com/ibitcy/react-native-hole-view) - Cut touch-through holes anywhere, perfect for onboarding highlights.
+- [@kesha-antonov/react-native-chat](https://github.com/kesha-antonov/react-native-chat) - Chat UI with streaming AI messages, reactions, and replies for iOS, Android, and web, the maintained successor to Gifted Chat.
 
 ### Lists
 
