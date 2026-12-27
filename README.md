@@ -174,6 +174,7 @@ Tools for building React Native apps with AI agents, and for putting AI inside y
 - [expo-image](https://docs.expo.dev/versions/latest/sdk/image/) - Fast, modern image component with caching and blurhash support.
 - [react-native-image-picker](https://github.com/react-native-image-picker/react-native-image-picker) - Native UI for selecting photos and videos.
 - [react-native-image-crop-picker](https://github.com/ivpusic/react-native-image-crop-picker) - Image picker with camera, cropping, and compression.
+- [react-native-image-markup](https://github.com/founden-bot/snapapp-annotate/tree/main/react-native) - Offline image annotation, cropping, and pixel-baked redaction component for Expo Go, New Architecture, iOS, Android, and Web (no native modules).
 - [react-native-camera-kit](https://github.com/teslamotors/react-native-camera-kit) - High-performance camera library with barcode scanning, by Tesla.
 - [react-native-image-resizer](https://github.com/bamlab/react-native-image-resizer) - Resize local images natively.
 
