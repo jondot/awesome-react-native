@@ -184,6 +184,7 @@ Tools for building React Native apps with AI agents, and for putting AI inside y
 - [react-native-track-player](https://github.com/doublesymmetry/react-native-track-player) - Full-featured audio player: background playback, Android Auto, CarPlay, lock-screen controls.
 - [react-native-audio-api](https://github.com/software-mansion/react-native-audio-api) - High-performance audio engine implementing the Web Audio API.
 - [react-native-sound](https://github.com/zmxv/react-native-sound) - Play sound clips natively.
+- [react-native-kanti-tts](https://github.com/kantiai/kanti-sdk/tree/main/phones/react-native) - Offline English text to speech with the voice inside the app, 254 KB.
 - [react-native-webrtc](https://github.com/react-native-webrtc/react-native-webrtc) - WebRTC for React Native.
 
 ### Maps & Location
