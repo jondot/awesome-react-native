@@ -61,6 +61,7 @@ Awesome React Native is a curated list of the best libraries, tools, and learnin
 - [Upgrade Helper](https://github.com/react-native-community/upgrade-helper) - Web tool that shows the exact diff between two React Native versions for painless upgrades.
 - [rn-diff-purge](https://github.com/react-native-community/rn-diff-purge) - The raw version-to-version diffs powering Upgrade Helper.
 - [Expo Examples](https://github.com/expo/examples) - Example projects demonstrating Expo APIs and integrations.
+- [SwipeClean: Photo Roll Cleaner](https://neocortexai.in/swipeclean) - On-device iOS Tinder-style camera roll cleaner with zero cloud uploads.
 
 ## AI-Assisted Development
 
